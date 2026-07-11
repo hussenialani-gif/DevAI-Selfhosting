@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | DevAI Self-Hosting</title>
+    <meta
+      name="description"
+      content="Sign in to DevAI Self-Hosting and continue building with your AI-native engineering workspace."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Prata&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./auth.css" />
+  </head>
+  <body class="auth-page">
+    <div class="auth-ambient"></div>
+    <div class="auth-gridlines"></div>
+    <div class="auth-noise"></div>
+
+    <div class="auth-frame">
+      <header class="auth-topbar">
+        <a class="auth-brand" href="./index.html" aria-label="DevAI home">
+          <span class="brand-mark">D</span>
+          <span class="brand-copy">
+            <strong>DevAI</strong>
+            <span>Self-Hosting</span>
+          </span>
+        </a>
+
+        <div class="auth-topbar-actions">
+          <a class="auth-utility-link" href="./register.html">Create account</a>
+          <button class="theme-toggle" type="button" aria-label="Switch theme">
+            <span class="theme-icon theme-icon-dark">◐</span>
+            <span class="theme-icon theme-icon-light">◑</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="auth-shell">
+        <section class="story-panel">
+          <div class="story-block">
+            <p class="eyebrow">Secure access for builders</p>
+            <p class="story-kicker">Authentication module</p>
+            <h1 class="story-title">Access the build room.</h1>
+            <p class="story-summary">
+              Sign in to the same workspace where chat, code, live preview, deployment,
+              and security all converge. The login flow is designed like the product:
+              elegant, fast, and built for serious teams.
+            </p>
+          </div>
+
+          <ul class="story-list">
+            <li>
+              <strong>Build full-stack apps with AI</strong>
+              <span>Ready</span>
+            </li>
+            <li>
+              <strong>Multi-model routing and specialist agents</strong>
+              <span>Live</span>
+            </li>
+            <li>
+              <strong>Self-host with deployment controls in one place</strong>
+              <span>Secure</span>
+            </li>
+            <li>
+              <strong>Desktop and mobile sessions stay in sync</strong>
+              <span>Trusted</span>
+            </li>
+          </ul>
+
+          <div class="story-metrics">
+            <article class="story-metric">
+              <strong>12</strong>
+              <span>Specialist agents in one workflow</span>
+            </article>
+            <article class="story-metric">
+              <strong>24/7</strong>
+              <span>Session monitoring across devices</span>
+            </article>
+            <article class="story-metric">
+              <strong>1</strong>
+              <span>Unified workspace after sign-in</span>
+            </article>
+          </div>
+
+          <div class="story-lower">
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <div class="avatar">AL</div>
+                <div>
+                  <p class="testimonial-name">Amina Lawson</p>
+                  <p class="testimonial-role">CTO, Northstar Labs</p>
+                </div>
+              </div>
+              <p class="testimonial-quote">
+                “It feels like entering a protected control room, not some throwaway SaaS form.
+                That confidence matters before the first prompt.”
+              </p>
+            </article>
+
+            <aside class="security-card">
+              <div class="status-row">
+                <span class="security-label">Session status</span>
+                <span class="status-pill">Protected</span>
+              </div>
+              <ul class="session-list">
+                <li>
+                  <p class="session-label">Desktop · Lagos</p>
+                  <p class="session-detail">Trusted device • Last active 3 min ago</p>
+                </li>
+                <li>
+                  <p class="session-label">Mobile · Safari</p>
+                  <p class="session-detail">Push verified • Synced in real time</p>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <section class="auth-card">
+          <div class="auth-head">
+            <div>
+              <p class="story-kicker">Member sign-in</p>
+              <h2 class="auth-title">Welcome back.</h2>
+            </div>
+            <p class="auth-subtitle">
+              Use your email and password, or take the fast lane with a connected provider.
+              New here? <a class="inline-link" href="./register.html">Create an account</a>.
+            </p>
+          </div>
+
+          <div class="social-grid">
+            <button class="social-button" type="button" data-social="Google">
+              <span class="social-mark">GGL</span>
+              <span>Google</span>
+            </button>
+            <button class="social-button" type="button" data-social="GitHub">
+              <span class="social-mark">GIT</span>
+              <span>GitHub</span>
+            </button>
+            <button class="social-button" type="button" data-social="Microsoft">
+              <span class="social-mark">MS</span>
+              <span>Microsoft</span>
+            </button>
+          </div>
+
+          <div class="separator"><span>Or continue with email</span></div>
+
+          <form class="auth-form" id="login-form" novalidate>
+            <div class="field-grid">
+              <label class="field" for="login-email">
+                <span class="field-label">Email address</span>
+                <span class="input-shell">
+                  <span class="input-icon">@</span>
+                  <input
+                    id="login-email"
+                    name="email"
+                    type="email"
+                    placeholder="name@company.com"
+                    autocomplete="email"
+                  />
+                </span>
+                <p class="error-text" aria-live="polite"></p>
+              </label>
+
+              <label class="field" for="login-password">
+                <span class="field-label">Password</span>
+                <span class="input-shell">
+                  <span class="input-icon">••</span>
+                  <input
+                    id="login-password"
+                    name="password"
+                    type="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    data-caps-target="login-password"
+                  />
+                  <button
+                    class="password-toggle"
+                    type="button"
+                    data-password-toggle="login-password"
+                    aria-pressed="false"
+                  >
+                    Show
+                  </button>
+                </span>
+                <p class="helper-text caps-warning" data-caps-warning="login-password">
+                  Caps Lock is on.
+                </p>
+                <p class="error-text" aria-live="polite"></p>
+              </label>
+            </div>
+
+            <div class="checkbox-row">
+              <label class="checkbox-line" for="remember-me">
+                <input id="remember-me" type="checkbox" name="rememberMe" />
+                <span>Keep me signed in on this trusted device</span>
+              </label>
+              <a class="inline-link" href="./forgot-password.html">Forgot password?</a>
+            </div>
+
+            <button class="button button-primary" type="submit">
+              Sign in to DevAI
+            </button>
+
+            <p class="footer-note">
+              Your session is encrypted, device-aware, and ready for email verification
+              enforcement when needed.
+            </p>
+          </form>
+
+          <div class="trust-grid">
+            <article class="trust-card">
+              <strong>Verification aware</strong>
+              <span>Unverified accounts route into the email confirmation flow automatically.</span>
+            </article>
+            <article class="trust-card">
+              <strong>Password manager friendly</strong>
+              <span>Inputs support autofill, reveal controls, and keyboard-first navigation.</span>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./auth.js"></script>
+  </body>
+</html>

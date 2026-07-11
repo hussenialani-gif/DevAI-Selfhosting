@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | DevAI Self-Hosting</title>
+    <meta
+      name="description"
+      content="Create a DevAI Self-Hosting account and start building with a premium AI-native workspace."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Prata&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./auth.css" />
+  </head>
+  <body class="auth-page">
+    <div class="auth-ambient"></div>
+    <div class="auth-gridlines"></div>
+    <div class="auth-noise"></div>
+
+    <div class="auth-frame">
+      <header class="auth-topbar">
+        <a class="auth-brand" href="./index.html" aria-label="DevAI home">
+          <span class="brand-mark">D</span>
+          <span class="brand-copy">
+            <strong>DevAI</strong>
+            <span>Self-Hosting</span>
+          </span>
+        </a>
+
+        <div class="auth-topbar-actions">
+          <a class="auth-utility-link" href="./login.html">Already a member</a>
+          <button class="theme-toggle" type="button" aria-label="Switch theme">
+            <span class="theme-icon theme-icon-dark">◐</span>
+            <span class="theme-icon theme-icon-light">◑</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="auth-shell">
+        <section class="story-panel">
+          <div class="story-block">
+            <p class="eyebrow">Open your command center</p>
+            <p class="story-kicker">Registration module</p>
+            <h1 class="story-title">Create the account that ships the work.</h1>
+            <p class="story-summary">
+              This is not a throwaway signup screen. It is the first moment the product
+              promises speed, control, security, and a workspace worthy of ambitious teams.
+            </p>
+          </div>
+
+          <ul class="story-list">
+            <li>
+              <strong>Free plan available from day one</strong>
+              <span>Launch</span>
+            </li>
+            <li>
+              <strong>Secure cloud workspace with self-hosted paths</strong>
+              <span>Hybrid</span>
+            </li>
+            <li>
+              <strong>Unlimited creative directions for product building</strong>
+              <span>Explore</span>
+            </li>
+            <li>
+              <strong>Multiple AI models working from one prompt stream</strong>
+              <span>Scale</span>
+            </li>
+          </ul>
+
+          <div class="story-metrics">
+            <article class="story-metric">
+              <strong>4</strong>
+              <span>Steps from signup to deployment</span>
+            </article>
+            <article class="story-metric">
+              <strong>∞</strong>
+              <span>Build directions your team can pursue</span>
+            </article>
+            <article class="story-metric">
+              <strong>1x</strong>
+              <span>Workspace for design, code, and ops</span>
+            </article>
+          </div>
+
+          <div class="story-lower">
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <div class="avatar">MS</div>
+                <div>
+                  <p class="testimonial-name">Mia Serrano</p>
+                  <p class="testimonial-role">Product Lead, Threadform</p>
+                </div>
+              </div>
+              <p class="testimonial-quote">
+                “The signup felt premium enough that the rest of the platform had to live up to it.
+                That is exactly the right first impression.”
+              </p>
+            </article>
+
+            <aside class="security-card">
+              <div class="status-row">
+                <span class="security-label">Starter kit</span>
+                <span class="status-pill">Enabled</span>
+              </div>
+              <ul class="session-list">
+                <li>
+                  <p class="session-label">Email verification</p>
+                  <p class="session-detail">Automatic handoff after account creation</p>
+                </li>
+                <li>
+                  <p class="session-label">Password policy</p>
+                  <p class="session-detail">Live strength meter and confirmation checks</p>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <section class="auth-card">
+          <div class="auth-head">
+            <div>
+              <p class="story-kicker">Create account</p>
+              <h2 class="auth-title">Start building.</h2>
+            </div>
+            <p class="auth-subtitle">
+              Register with a provider or create a secure email-and-password account.
+              Already set up? <a class="inline-link" href="./login.html">Sign in</a>.
+            </p>
+          </div>
+
+          <div class="social-grid">
+            <button class="social-button" type="button" data-social="Google">
+              <span class="social-mark">GGL</span>
+              <span>Google</span>
+            </button>
+            <button class="social-button" type="button" data-social="GitHub">
+              <span class="social-mark">GIT</span>
+              <span>GitHub</span>
+            </button>
+            <button class="social-button" type="button" data-social="Apple">
+              <span class="social-mark">APL</span>
+              <span>Apple</span>
+            </button>
+          </div>
+
+          <div class="separator"><span>Or create with email</span></div>
+
+          <form class="auth-form" id="register-form" novalidate>
+            <div class="field-grid">
+              <label class="field" for="register-name">
+                <span class="field-label">Full name</span>
+                <span class="input-shell">
+                  <span class="input-icon">ID</span>
+                  <input
+                    id="register-name"
+                    name="name"
+                    type="text"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                  />
+                </span>
+                <p class="error-text" aria-live="polite"></p>
+              </label>
+
+              <label class="field" for="register-email">
+                <span class="field-label">Email address</span>
+                <span class="input-shell">
+                  <span class="input-icon">@</span>
+                  <input
+                    id="register-email"
+                    name="email"
+                    type="email"
+                    placeholder="you@company.com"
+                    autocomplete="email"
+                  />
+                </span>
+                <p class="error-text" aria-live="polite"></p>
+              </label>
+            </div>
+
+            <div class="field-grid two-col">
+              <label class="field" for="register-password">
+                <span class="field-label">Password</span>
+                <span class="input-shell">
+                  <span class="input-icon">••</span>
+                  <input
+                    id="register-password"
+                    name="password"
+                    type="password"
+                    placeholder="Create a secure password"
+                    autocomplete="new-password"
+                    data-strength-target="register"
+                  />
+                  <button
+                    class="password-toggle"
+                    type="button"
+                    data-password-toggle="register-password"
+                    aria-pressed="false"
+                  >
+                    Show
+                  </button>
+                </span>
+                <p class="error-text" aria-live="polite"></p>
+              </label>
+
+              <label class="field" for="register-confirm-password">
+                <span class="field-label">Confirm password</span>
+                <span class="input-shell">
+                  <span class="input-icon">✓</span>
+                  <input
+                    id="register-confirm-password"
+                    name="confirmPassword"
+                    type="password"
+                    placeholder="Repeat your password"
+                    autocomplete="new-password"
+                  />
+                  <button
+                    class="password-toggle"
+                    type="button"
+                    data-password-toggle="register-confirm-password"
+                    aria-pressed="false"
+                  >
+                    Show
+                  </button>
+                </span>
+                <p class="error-text" aria-live="polite"></p>
+              </label>
+            </div>
+
+            <div class="password-strength" data-strength-meter="register">
+              <div class="strength-bars">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <p class="strength-label">Password strength will appear as you type.</p>
+            </div>
+
+            <div class="feature-pills">
+              <span class="feature-tag">8+ characters</span>
+              <span class="feature-tag">Upper + lower case</span>
+              <span class="feature-tag">Number required</span>
+              <span class="feature-tag">Special character</span>
+            </div>
+
+            <label class="checkbox-line" for="register-terms">
+              <input id="register-terms" type="checkbox" name="terms" />
+              <span>
+                I agree to the <a class="inline-link" href="./index.html#cta">Terms of Service</a>
+                and <a class="inline-link" href="./index.html#cta">Privacy Policy</a>.
+              </span>
+            </label>
+
+            <button class="button button-primary" type="submit">
+              Create account
+            </button>
+
+            <p class="footer-note">
+              After signup, you’ll be sent into a dedicated verification step before moving deeper
+              into the workspace.
+            </p>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="./auth.js"></script>
+  </body>
+</html>

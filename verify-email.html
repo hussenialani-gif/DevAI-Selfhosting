@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verify Email | DevAI Self-Hosting</title>
+    <meta
+      name="description"
+      content="Verify your email to unlock the next steps in DevAI Self-Hosting."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Prata&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./auth.css" />
+  </head>
+  <body class="auth-page">
+    <div class="auth-ambient"></div>
+    <div class="auth-gridlines"></div>
+    <div class="auth-noise"></div>
+
+    <div class="auth-frame">
+      <header class="auth-topbar">
+        <a class="auth-brand" href="./index.html" aria-label="DevAI home">
+          <span class="brand-mark">D</span>
+          <span class="brand-copy">
+            <strong>DevAI</strong>
+            <span>Self-Hosting</span>
+          </span>
+        </a>
+
+        <div class="auth-topbar-actions">
+          <a class="auth-utility-link" href="./login.html">Back to login</a>
+          <button class="theme-toggle" type="button" aria-label="Switch theme">
+            <span class="theme-icon theme-icon-dark">◐</span>
+            <span class="theme-icon theme-icon-light">◑</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="auth-shell">
+        <section class="story-panel">
+          <div class="story-block">
+            <p class="eyebrow">Verification checkpoint</p>
+            <p class="story-kicker">Email ownership</p>
+            <h1 class="story-title">Confirm the inbox, unlock the workspace.</h1>
+            <p class="story-summary">
+              Verification keeps the platform trusted before projects, deployments, invites,
+              and future security controls go live across the account.
+            </p>
+          </div>
+
+          <div class="illustration-panel">
+            <div class="mail-illustration" aria-hidden="true">
+              <div class="mail-orbit"></div>
+              <div class="mail-card"></div>
+              <div class="mail-core"></div>
+              <div class="mail-spark one"></div>
+              <div class="mail-spark two"></div>
+            </div>
+          </div>
+
+          <div class="story-lower">
+            <article class="info-card">
+              <p class="mini-label">Why it matters</p>
+              <h3 class="info-title">Protect deploys, invites, and sensitive actions.</h3>
+              <p class="info-copy">
+                Verified email becomes the foundation for stronger security rules, device alerts,
+                and future two-factor protection.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <p class="mini-label">Need a different address?</p>
+              <h3 class="info-title">You can switch without breaking the flow.</h3>
+              <p class="info-copy">
+                Go back, update the email, and continue from a clean verification state.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="auth-card" data-variant="compact">
+          <div class="auth-head">
+            <div>
+              <p class="story-kicker">Email verification</p>
+              <h2 class="auth-title">Check your inbox.</h2>
+            </div>
+            <p class="auth-subtitle">
+              We sent a verification link to <span class="inline-link" data-user-email>your email</span>.
+              Open the message and confirm the account to continue.
+            </p>
+          </div>
+
+          <div class="verification-stack">
+            <article class="info-card">
+              <p class="mail-heading">Verification sent</p>
+              <p class="status-copy">
+                If you don’t see it in a minute, check spam, promotions, or resend from here.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <p class="mail-heading">On mobile</p>
+              <p class="status-copy">
+                Opening your mail app keeps the path simple when users move between devices.
+              </p>
+            </article>
+          </div>
+
+          <div class="inline-link-row">
+            <a class="button button-secondary" href="mailto:">Open mail app</a>
+            <button class="button button-primary" type="button" data-resend-button>
+              Resend verification
+            </button>
+          </div>
+
+          <div class="inline-link-row">
+            <a class="button button-ghost" href="./register.html">Change email</a>
+            <a class="button button-ghost" href="./login.html">Back to login</a>
+          </div>
+
+          <p class="footer-note">
+            Some teams require a verified email before deployment, team invites, or billing access.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <script src="./auth.js"></script>
+  </body>
+</html>
