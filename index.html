@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevAI Self-Hosting</title>
+    <meta
+      name="description"
+      content="DevAI Self-Hosting is the AI software engineering platform for building, deploying, and managing production-grade applications from one unified workspace."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <div class="grain"></div>
+
+      <header class="topbar">
+        <div class="brand-lockup">
+          <a class="brand" href="#hero" aria-label="DevAI home">
+            <span class="brand-mark">D</span>
+            <span class="brand-text">
+              <strong>DevAI</strong>
+              <em>Self-Hosting</em>
+            </span>
+          </a>
+        </div>
+
+        <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-panel">
+          <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#solutions">Solutions</a>
+            <a href="#templates">Templates</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#documentation">Documentation</a>
+            <a href="#resources">Resources</a>
+            <a href="#blog">Blog</a>
+            <a href="#changelog">Changelog</a>
+          </div>
+
+          <div class="nav-actions">
+            <button class="theme-toggle" type="button" aria-label="Switch theme">
+              <span class="theme-icon theme-icon-dark">◐</span>
+              <span class="theme-icon theme-icon-light">◑</span>
+            </button>
+
+            <label class="language-select">
+              <span class="sr-only">Language</span>
+              <select aria-label="Language">
+                <option>EN</option>
+                <option>FR</option>
+                <option>DE</option>
+              </select>
+            </label>
+
+            <a class="text-link" href="#cta">Login</a>
+            <a class="button button-primary" href="#cta">Get Started Free</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero section" id="hero">
+          <div class="hero-copy">
+            <p class="eyebrow badge">★ The Next Generation AI Developer Platform</p>
+            <p class="section-kicker">AI software engineering operating system</p>
+            <h1>
+              Build anything.<br />
+              <span>Orchestrate everything.</span>
+            </h1>
+            <p class="hero-summary">
+              DevAI Self-Hosting unifies AI chat, code editing, terminals, live preview,
+              deployment, databases, project ops, and specialized AI agents into a single
+              workspace built for serious software teams.
+            </p>
+
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span>Live prompt demo</span>
+                <span class="status-dot"></span>
+              </div>
+              <div class="prompt-box-body">
+                <span class="prompt-label">Prompt</span>
+                <p id="prompt-rotator">Build a restaurant booking app with AI agents.</p>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#pricing">Start Building Free</a>
+              <a class="button button-secondary" href="#showcase">Watch Demo</a>
+            </div>
+
+            <ul class="benefits-list">
+              <li>No credit card required</li>
+              <li>Free forever plan</li>
+              <li>Deploy in minutes</li>
+              <li>Multi-model AI</li>
+              <li>Desktop and mobile support</li>
+            </ul>
+
+            <div class="hero-metrics">
+              <article>
+                <strong data-counter="12">0</strong>
+                <span>AI specialists in one workflow</span>
+              </article>
+              <article>
+                <strong data-counter="99.98">0</strong>
+                <span>Platform uptime for hosted runtime</span>
+              </article>
+              <article>
+                <strong data-counter="4">0</strong>
+                <span>Steps from idea to deployment</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-stage">
+            <div class="workspace-window">
+              <div class="workspace-chrome">
+                <div class="chrome-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="workspace-tabs">
+                  <button class="preview-tab is-active" data-view="desktop">Desktop</button>
+                  <button class="preview-tab" data-view="mobile">Mobile</button>
+                  <button class="preview-tab" data-view="deploy">Deploy</button>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <aside class="workspace-sidebar">
+                  <span class="mini-label">Agents</span>
+                  <ul>
+                    <li class="active">Frontend Agent</li>
+                    <li>Backend Agent</li>
+                    <li>DevOps Agent</li>
+                    <li>Database Agent</li>
+                    <li>QA Agent</li>
+                    <li>Security Agent</li>
+                  </ul>
+                </aside>
+
+                <div class="workspace-main">
+                  <div class="build-timeline">
+                    <div class="timeline-step complete">
+                      <span>01</span>
+                      <p>Architecture mapped</p>
+                    </div>
+                    <div class="timeline-step active">
+                      <span>02</span>
+                      <p>UI generating live</p>
+                    </div>
+                    <div class="timeline-step">
+                      <span>03</span>
+                      <p>Deployment pipeline</p>
+                    </div>
+                  </div>
+
+                  <div class="preview-stack">
+                    <article class="preview-frame preview-desktop is-visible" data-panel="desktop">
+                      <div class="frame-header">
+                        <span>AI Workspace</span>
+                        <span class="pulse-pill">Live preview</span>
+                      </div>
+                      <div class="desktop-layout">
+                        <div class="desktop-chat">
+                          <p class="mono-chip">AI planner</p>
+                          <h3>Generating a SaaS booking platform</h3>
+                          <div class="message-row left">Creating product architecture...</div>
+                          <div class="message-row right">UI spec approved. Building dashboard.</div>
+                          <div class="message-row left">API routes, auth, and billing connected.</div>
+                        </div>
+                        <div class="desktop-preview">
+                          <div class="mini-dashboard">
+                            <div class="mini-stat">
+                              <span>Deployments</span>
+                              <strong>24</strong>
+                            </div>
+                            <div class="mini-stat">
+                              <span>Latency</span>
+                              <strong>84ms</strong>
+                            </div>
+                            <div class="mini-feed"></div>
+                            <div class="mini-feed alt"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="preview-frame preview-mobile" data-panel="mobile">
+                      <div class="frame-header">
+                        <span>Mobile workspace</span>
+                        <span class="pulse-pill">Synced</span>
+                      </div>
+                      <div class="phone-shell">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                          <div class="mobile-card">
+                            <span class="mono-chip">Build status</span>
+                            <h3>Restaurant app</h3>
+                            <p>Frontend, API, and database agents are collaborating.</p>
+                          </div>
+                          <div class="mobile-bars">
+                            <span></span><span></span><span></span>
+                          </div>
+                          <div class="mobile-chat">
+                            <div>Generated booking flow</div>
+                            <div>Validated auth guards</div>
+                            <div>Ready to deploy</div>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="preview-frame preview-deploy" data-panel="deploy">
+                      <div class="frame-header">
+                        <span>Deployment control</span>
+                        <span class="pulse-pill">Shipping</span>
+                      </div>
+                      <div class="deploy-grid">
+                        <div class="deploy-card">
+                          <small>Target</small>
+                          <strong>Docker + VPS</strong>
+                        </div>
+                        <div class="deploy-card">
+                          <small>Region</small>
+                          <strong>Frankfurt</strong>
+                        </div>
+                        <div class="deploy-log">
+                          <span>Provisioning runtime</span>
+                          <span>Applying migrations</span>
+                          <span>Configuring SSL</span>
+                          <span>Deployment successful</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="trusted section" id="solutions">
+          <div class="section-heading">
+            <p class="section-kicker">Trusted stack compatibility</p>
+            <h2>Built to work with the tools modern teams already rely on.</h2>
+          </div>
+          <div class="logo-marquee">
+            <span>GitHub</span>
+            <span>Docker</span>
+            <span>DigitalOcean</span>
+            <span>Vercel</span>
+            <span>Cloudflare</span>
+            <span>PostgreSQL</span>
+            <span>React</span>
+            <span>Next.js</span>
+            <span>FastAPI</span>
+            <span>Firebase</span>
+          </div>
+        </section>
+
+        <section class="features section" id="features">
+          <div class="section-heading">
+            <p class="section-kicker">Platform features</p>
+            <h2>Everything needed to design, build, deploy, and operate software from one command center.</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-icon">AI</span>
+              <h3>AI Software Engineer</h3>
+              <p>Generate complete applications with architecture, code, UI, tests, and deployment in one flow.</p>
+              <a href="#cta">Learn More</a>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon">UI</span>
+              <h3>Visual UI Builder</h3>
+              <p>Design interfaces visually, refine with prompts, and export production-grade frontend code.</p>
+              <a href="#showcase">Learn More</a>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon">API</span>
+              <h3>Backend Generator</h3>
+              <p>Create APIs, auth flows, business logic, and service integrations without leaving the workspace.</p>
+              <a href="#showcase">Learn More</a>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon">DB</span>
+              <h3>Database Designer</h3>
+              <p>Model schemas visually, generate migrations, and inspect live data across environments.</p>
+              <a href="#showcase">Learn More</a>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon">DEP</span>
+              <h3>One-click Deployment</h3>
+              <p>Ship to cloud providers, Docker, VPS servers, or fully self-hosted infrastructure in minutes.</p>
+              <a href="#pricing">Learn More</a>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon">FIX</span>
+              <h3>AI Debugger</h3>
+              <p>Catch issues across UI, backend, performance, and infra before they reach production.</p>
+              <a href="#faq">Learn More</a>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon">DOC</span>
+              <h3>Documentation Generator</h3>
+              <p>Generate README files, handoff notes, API references, and change summaries as work happens.</p>
+              <a href="#documentation">Learn More</a>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon">MUL</span>
+              <h3>Multi-Agent System</h3>
+              <p>Coordinate specialist AI agents for frontend, backend, DevOps, database, QA, and security work.</p>
+              <a href="#resources">Learn More</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="showcase section" id="showcase">
+          <div class="section-heading">
+            <p class="section-kicker">Platform showcase</p>
+            <h2>A complete product-building environment, not just a chat box.</h2>
+          </div>
+
+          <div class="showcase-grid">
+            <article class="showcase-card wide">
+              <div>
+                <span class="mono-chip">Desktop workspace</span>
+                <h3>Chat, files, code, terminal, preview, and deploy in one view.</h3>
+              </div>
+              <div class="showcase-visual workspace-visual">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </article>
+            <article class="showcase-card">
+              <span class="mono-chip">Mobile workspace</span>
+              <h3>Approve builds, review deployments, and manage projects on the go.</h3>
+            </article>
+            <article class="showcase-card">
+              <span class="mono-chip">UI designer</span>
+              <h3>Move from prompt to polished product surfaces with live component previews.</h3>
+            </article>
+            <article class="showcase-card">
+              <span class="mono-chip">Database manager</span>
+              <h3>Inspect models, query records, and ship migrations without context switching.</h3>
+            </article>
+            <article class="showcase-card">
+              <span class="mono-chip">Deployment</span>
+              <h3>See environment status, rollout logs, and uptime indicators in real time.</h3>
+            </article>
+            <article class="showcase-card">
+              <span class="mono-chip">Monitoring</span>
+              <h3>Track performance, incidents, and project health from one operational surface.</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="templates section" id="templates">
+          <div class="section-heading">
+            <p class="section-kicker">Project templates</p>
+            <h2>Launch production-ready starting points instead of empty repositories.</h2>
+          </div>
+
+          <div class="template-track">
+            <article class="template-card">
+              <div class="template-thumb thumb-saas"></div>
+              <h3>SaaS Dashboard</h3>
+              <p>Next.js, PostgreSQL, Auth</p>
+              <div class="template-actions">
+                <a href="#showcase">Preview</a>
+                <a href="#cta">Use Template</a>
+              </div>
+            </article>
+            <article class="template-card">
+              <div class="template-thumb thumb-chat"></div>
+              <h3>AI Chat</h3>
+              <p>Realtime UI, agents, billing</p>
+              <div class="template-actions">
+                <a href="#showcase">Preview</a>
+                <a href="#cta">Use Template</a>
+              </div>
+            </article>
+            <article class="template-card">
+              <div class="template-thumb thumb-crm"></div>
+              <h3>CRM Suite</h3>
+              <p>Teams, workflows, analytics</p>
+              <div class="template-actions">
+                <a href="#showcase">Preview</a>
+                <a href="#cta">Use Template</a>
+              </div>
+            </article>
+            <article class="template-card">
+              <div class="template-thumb thumb-commerce"></div>
+              <h3>Ecommerce</h3>
+              <p>Catalog, checkout, fulfillment</p>
+              <div class="template-actions">
+                <a href="#showcase">Preview</a>
+                <a href="#cta">Use Template</a>
+              </div>
+            </article>
+            <article class="template-card">
+              <div class="template-thumb thumb-admin"></div>
+              <h3>Admin Dashboard</h3>
+              <p>Auth, roles, reporting</p>
+              <div class="template-actions">
+                <a href="#showcase">Preview</a>
+                <a href="#cta">Use Template</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="workflow section" id="documentation">
+          <div class="section-heading">
+            <p class="section-kicker">How it works</p>
+            <h2>From idea to deployment in four tight steps.</h2>
+          </div>
+
+          <div class="workflow-grid">
+            <article>
+              <span>01</span>
+              <h3>Describe your idea</h3>
+              <p>Start with a product prompt, a rough spec, or an imported repo.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>AI creates the architecture</h3>
+              <p>Specialist agents plan the stack, routes, data model, and deployment shape.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>AI builds the application</h3>
+              <p>Frontend, backend, database, QA, and security workflows run in parallel.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Deploy with one click</h3>
+              <p>Ship to cloud, VPS, Docker, or self-hosted infrastructure from the same workspace.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="comparison section" id="resources">
+          <div class="section-heading">
+            <p class="section-kicker">Why choose DevAI</p>
+            <h2>A better workflow than stitching together disconnected tools.</h2>
+          </div>
+
+          <div class="comparison-table">
+            <div class="comparison-row comparison-head">
+              <span>Capability</span>
+              <span>Typical workflow</span>
+              <span>DevAI Self-Hosting</span>
+            </div>
+            <div class="comparison-row">
+              <span>Multiple AI models</span>
+              <span>Manual context switching</span>
+              <span>Unified model orchestration</span>
+            </div>
+            <div class="comparison-row">
+              <span>Autonomous development</span>
+              <span>Single assistant, limited execution</span>
+              <span>Multi-agent collaboration</span>
+            </div>
+            <div class="comparison-row">
+              <span>Visual designer</span>
+              <span>Separate design and code tools</span>
+              <span>Native design-to-code workflow</span>
+            </div>
+            <div class="comparison-row">
+              <span>Mobile support</span>
+              <span>Minimal companion tools</span>
+              <span>Responsive workspace and approvals</span>
+            </div>
+            <div class="comparison-row">
+              <span>Self-healing code</span>
+              <span>Manual debugging loops</span>
+              <span>Automated issue detection and repair</span>
+            </div>
+            <div class="comparison-row">
+              <span>Deployment</span>
+              <span>External CI/CD setup</span>
+              <span>Built-in runtime and one-click shipping</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="testimonials section" id="blog">
+          <div class="section-heading">
+            <p class="section-kicker">User testimonials</p>
+            <h2>Teams use DevAI when shipping speed matters, but so does control.</h2>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <div class="avatar">AL</div>
+                <div>
+                  <h3>Amina Lawson</h3>
+                  <p>CTO, Northstar Labs</p>
+                </div>
+              </div>
+              <strong>★★★★★</strong>
+              <p>“We went from a product brief to a working internal platform in days. The multi-agent handoff is the first AI workflow that actually feels operational.”</p>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <div class="avatar">RK</div>
+                <div>
+                  <h3>Rahul Kapur</h3>
+                  <p>Founder, RelayStack</p>
+                </div>
+              </div>
+              <strong>★★★★★</strong>
+              <p>“The best part is not the code generation. It’s the fact that chat, terminal, preview, deploy, and environment management finally live in one place.”</p>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-head">
+                <div class="avatar">MS</div>
+                <div>
+                  <h3>Mia Serrano</h3>
+                  <p>Product Lead, Threadform</p>
+                </div>
+              </div>
+              <strong>★★★★★</strong>
+              <p>“We self-host for client environments with strict controls, and DevAI still gives us the speed of a modern AI-native development platform.”</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="pricing section" id="pricing">
+          <div class="section-heading">
+            <p class="section-kicker">Pricing</p>
+            <h2>Start free, scale to teams, or bring the full platform in-house.</h2>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card">
+              <p class="plan">Free</p>
+              <h3>$0</h3>
+              <ul>
+                <li>Limited AI requests</li>
+                <li>Limited projects</li>
+                <li>Community support</li>
+              </ul>
+              <a class="button button-secondary" href="#cta">Get Started</a>
+            </article>
+            <article class="pricing-card featured">
+              <p class="plan">Pro</p>
+              <h3>$39</h3>
+              <ul>
+                <li>Unlimited AI requests</li>
+                <li>Unlimited projects</li>
+                <li>Faster build pipelines</li>
+                <li>Priority support</li>
+              </ul>
+              <a class="button button-primary" href="#cta">Start Pro</a>
+            </article>
+            <article class="pricing-card">
+              <p class="plan">Team</p>
+              <h3>$129</h3>
+              <ul>
+                <li>Shared workspaces</li>
+                <li>Team management</li>
+                <li>Analytics and notifications</li>
+              </ul>
+              <a class="button button-secondary" href="#cta">Talk to Sales</a>
+            </article>
+            <article class="pricing-card">
+              <p class="plan">Enterprise</p>
+              <h3>Custom</h3>
+              <ul>
+                <li>Custom deployment</li>
+                <li>Advanced security</li>
+                <li>Dedicated support</li>
+              </ul>
+              <a class="button button-secondary" href="#cta">Contact Us</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="faq section" id="faq">
+          <div class="section-heading">
+            <p class="section-kicker">FAQ</p>
+            <h2>Questions teams ask before they move serious development into AI-native workflows.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details>
+              <summary>Is there a free plan?</summary>
+              <p>Yes. The free plan is designed for early exploration, lightweight projects, and learning the platform workflow.</p>
+            </details>
+            <details>
+              <summary>Which AI models are supported?</summary>
+              <p>The platform is designed for multi-model orchestration so teams can route work across different models depending on task and budget.</p>
+            </details>
+            <details>
+              <summary>Can I deploy to my own server?</summary>
+              <p>Yes. DevAI supports cloud providers, VPS environments, Docker targets, and self-hosted infrastructure.</p>
+            </details>
+            <details>
+              <summary>Does it work on mobile?</summary>
+              <p>Yes. The workspace and landing experience are responsive, with mobile-optimized approvals, previews, and project oversight.</p>
+            </details>
+            <details>
+              <summary>Can I import existing projects?</summary>
+              <p>Yes. Existing repositories can be brought into the workspace so the AI agents can analyze, extend, and maintain them.</p>
+            </details>
+            <details>
+              <summary>Can the AI edit my current code?</summary>
+              <p>Yes. DevAI is designed to operate on live codebases with chat, editor, terminal, preview, and version control in one environment.</p>
+            </details>
+          </div>
+        </section>
+
+        <section class="cta section" id="cta">
+          <div class="cta-panel">
+            <p class="section-kicker">Start now</p>
+            <h2>Move from idea to deployed product inside one AI-native workspace.</h2>
+            <p>
+              Give your team the speed of collaborative AI agents with the control of self-hosted infrastructure and deployment.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#hero">Start Building Free</a>
+              <a class="button button-secondary" href="#pricing">Schedule a Demo</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer section" id="changelog">
+        <div class="footer-grid">
+          <div>
+            <p class="section-kicker">Product</p>
+            <a href="#features">Features</a>
+            <a href="#templates">Templates</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#showcase">Roadmap</a>
+            <a href="#changelog">Changelog</a>
+          </div>
+          <div>
+            <p class="section-kicker">Resources</p>
+            <a href="#documentation">Documentation</a>
+            <a href="#documentation">Tutorials</a>
+            <a href="#blog">Blog</a>
+            <a href="#resources">API Reference</a>
+          </div>
+          <div>
+            <p class="section-kicker">Company</p>
+            <a href="#cta">About</a>
+            <a href="#cta">Careers</a>
+            <a href="#cta">Contact</a>
+            <a href="#cta">Partners</a>
+          </div>
+          <div>
+            <p class="section-kicker">Legal</p>
+            <a href="#cta">Privacy Policy</a>
+            <a href="#cta">Terms of Service</a>
+            <a href="#cta">Cookie Policy</a>
+          </div>
+          <div>
+            <p class="section-kicker">Social</p>
+            <a href="#cta">GitHub</a>
+            <a href="#cta">X</a>
+            <a href="#cta">LinkedIn</a>
+            <a href="#cta">Discord</a>
+            <a href="#cta">YouTube</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
